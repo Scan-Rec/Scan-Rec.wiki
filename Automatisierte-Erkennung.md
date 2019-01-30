@@ -1,5 +1,4 @@
-# Erweiterte Erkennungsmethoden
-## Automatisierte Erkennung
+# Automatisierte Erkennung
 Für die Automatisierte Erkennung wurden zahlreiche Möglichkeiten entdeckt, die bisher lediglich als Prototyp existieren. Wir freuen uns auf eure Mithilfe die Protyphase zu verlassen.
 ## Mautbrücken als Testobjekte
 Auch wer keinen Kennzeichenscanner in der Nähe hat, kann sich an der (Hardware)Entwicklung/Test zur automatisierten Erkennung beteiligen. Mautbrücken funktionieren sehr ähnlich und sind viel häufiger anzutreffen. Diese haben für jede Fahrspurt inklusive Strandstreifen gleich mindestens 2 Scanner. Gut zu wissen: Laut Wikipedia dürfen aus Datenschutzgründen nicht alle Mautbrücken gleichzeitig betrieben werden https://de.wikipedia.org/wiki/Mautbr%C3%BCcke Es sollen nur 10 % aller LKWs kontrolliert werden. Bei unseren Tests über Monate hinweg zu verschiedenen Tages und Nachtzeiten bei verschiedenen Mautbrücken auf verschiedenen Autobahnen waren diese immer aktiv.
