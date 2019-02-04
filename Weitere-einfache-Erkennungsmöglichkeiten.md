@@ -5,7 +5,7 @@ Bei der einfachsten Erkennungsmöglichkeit sucht man nach den Scannern per bloß
 
 ![]( http://www.patrick-breyer.de/wp-content/uploads/2018/10/A3-Hengersberg-Richtung-Regensburg.jpg)
 
-![]( www.patrick-breyer.de/wp-content/uploads/2018/10/A9-R%C3%B6thenbach-Richtung-Bayreuth.jpg)
+![]( http://www.patrick-breyer.de/wp-content/uploads/2018/10/A9-R%C3%B6thenbach-Richtung-Bayreuth.jpg)
 
 ## Nutzung von Smartphones oder Webcams
 ### Aufzeichnung der Fahrt
