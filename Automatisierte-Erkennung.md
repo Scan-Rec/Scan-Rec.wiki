@@ -73,6 +73,8 @@ Mobile Kennzeichenscanner sehen aus wie Blitzer und blitzen wahrscheinlich zur T
 Eine kurzfristige Warnung über Radiosender oder/und auch die Blitzer.de Option „Verkehrskontrolle“ hilft andere Verkehrsteilnehmern zu warnen und so ihr Recht auf informationelle Selbstbestimmung zumindest teilweise wahrzunehmen.
 
 Das bayerische Fernsehen brachte einen Bericht über die neuen mobilen Scanner der Polizei. Es gibt Scanner auf Stativen und Scanner im Blaulichtbalken der Streifenwagen integriert. Vom technischen Aufbau sehen sie ähnlich wie die neuen Mautsäulen aus. Denkbar ist hier ein dauerhaftes IR-Licht zur Beleuchtung. Eine automatisierbare Enttarnmethode ist hier mit zwei Kameras aufzunehmen. Eine IR und eine normales Licht. Ist es in der IR-Kamera hell wo es bei der Normallichtkamera dunkel bleibt, wurde IR-Licht und ein Scanner gefunden. Ein solcher Vergleichsalgorithmus (einfache Subtraktion zweier Bilder) ist für Profis leicht zu implementieren. Die Scanner im Blaulichtbalken messen euch von hinten, d.h. das Polizeiauto muss hinter euch fahren um euch zu erfassen. Wir freuen uns auch hier über Einsendungen über „Issues“.
+Mobile Kennzeichenscanner sind etwa auf Kennzeichenhöhe angebracht. Für stationäre Scanner ist diese Position untauglich, da bei Regen und insbesondere im Winter Salzwasser die Scanner durch das hochgeschleuderte Wasser sehr schnell verdrecken.
+
 
 Bilder aus dem BR Bericht:
 Mobiler Scanner auf Stativ:
@@ -82,3 +84,30 @@ Mobiler Scanner auf Stativ:
 Mobiler Scanner im Blaulichtbalken:
 ![]( https://raw.githubusercontent.com/Scan-Rec/Scan-Rec/master/Ressourcen/Mobile-Scanner/BR%20Ansicht%20mobiler%20Scanner%20im%20Blaulicht.jpg )
 
+## Schnelle Erkennung
+Das ZDF brachte in heute am 05.02.2019 einen Beitrag über die Entscheidung des Bundesverfassungsgerichts zum  Kennzeichenscanning und dazu mehrere Szenen von mobilen Kennzeichenscannern. Radarkontrollen aus einem Fahrzeug blitzen durch eine getönte Heckscheibe um die Radartechnik vor dem Autofahrer besser zu verstecken. Getönte Heckscheiben lassen lassen nur sehr wenig Infrarotlicht durch, deswegen kann die Kennzeichenscan-Technik nicht hinter einer getönten Heckscheibe versteckt werden. Die ZDF Bilder zeigen das. Dort ist dann z.B. ein Fahrzeug mit einer herkömlichen Heckscheibe, aber getönten Seitenscheiben zu sehen. Eine Kombination, die so nicht verkauft wird und alle Alarmglocken schrillen lässt. Ein blitzerähnlicher Aufbau in einem Fahrzeug ohne getönte Heckscheibe ist mit an Sicherheit grenzender Wahrscheinlichkeit ein Kennzeichenscanner!
+
+Fahrzeug mit getönten Seitenscheiben aber normaler Heckscheibe
+
+![](https://github.com/Scan-Rec/Scan-Rec/blob/master/Ressourcen/Mobile-Scanner/ZDF%20heute%2005.02.2019%20Mobiler%20Kennzeichenscanner%20mit%20unget%C3%B6nter%20Heckscheibe%20und%20get%C3%B6nten%20Seitenscheiben.jpg)
+
+
+Weiterer Kennzeichenscanner im Fahrzeug
+
+![](https://raw.githubusercontent.com/Scan-Rec/Scan-Rec/master/Ressourcen/Mobile-Scanner/ZDF%20heute%2005.02.2019%20Mobiler%20Kennzeichenscanner%20im%20Fahrzeug.jpg)
+
+
+Weiterer mobiler Kennzeichenscanner 
+
+![](https://github.com/Scan-Rec/Scan-Rec/blob/master/Ressourcen/Mobile-Scanner/ZDF%20heute%2005.02.2019%20Mobiler%20Kennzeichenscanner.jpg)
+
+
+
+Hier noch ein weiterer sehr unauffälliger mobiler Scanner aus dem SR-Fernsehen
+
+![](https://github.com/Scan-Rec/Scan-Rec/blob/master/Ressourcen/Mobile-Scanner/SR%20aktuell%2005.02.2019.jpg)
+
+
+Folgendes Scannermodell dürfte schon etwas älter sein
+
+![](https://github.com/Scan-Rec/Scan-Rec/blob/master/Ressourcen/Mobile-Scanner/ZDF%20heute%20%2005.02.2019%20mobiler%20Scanner%20Stativ.jpg)
