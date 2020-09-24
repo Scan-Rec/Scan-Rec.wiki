@@ -10,6 +10,8 @@
 
 * [Standorte](https://github.com/Scan-Rec/Scan-Rec/wiki/Standorte)
 
+* [AKE Bayern Standorte](https://github.com/Scan-Rec/Scan-Rec/wiki/AKE-Bayern-Standorte)
+
 * [Tipps und Tricks](https://github.com/Scan-Rec/Scan-Rec/wiki/Tipps-und-Tricks)
 
 * [Weitere einfache Erkennungsmöglichkeiten](https://github.com/Scan-Rec/Scan-Rec/wiki/Weitere-einfache-Erkennungsm%C3%B6glichkeiten)
