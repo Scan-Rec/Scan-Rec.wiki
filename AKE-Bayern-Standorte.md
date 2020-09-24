@@ -7,7 +7,7 @@ Während der Artikel [AKE Standorte](https://github.com/Scan-Rec/Scan-Rec/wiki/A
 
 Umfahrung? Wahrscheinlich über Standstreifen möglich
 
-<img width="250" src="../../Ressourcen/AKE-Bayern-Bilder/A3-vor-Aschaffenburg.jpg" />
+<img width="250" src="../../tree/master/Ressourcen/AKE-Bayern-Bilder/A3-vor-Aschaffenburg.jpg" />
 
 ![A3 AKE bei Aschaffenburg / Ostermannbrücke](https://raw.githubusercontent.com/Scan-Rec/Scan-Rec/master/Ressourcen/AKE-Bayern-Bilder/A3-vor-Aschaffenburg.jpg =250px)
 
