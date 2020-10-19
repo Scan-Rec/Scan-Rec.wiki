@@ -1,13 +1,16 @@
-# Funktionsweise
-## Funktionsweise der Kennzeichenscanner
+# KFZ-Kennzeichen-Scanning Funktionsweise
+## Funktionsweise der automatisierten Kennzeichenscanner
 Die stationären Kennzeichenscanner nehmen die Autos von hinten in einem Abstand von ca. 8-15 Metern auf. Je Fahrspur gibt es maximal eine Aufnahmeeinheit. Ist sie ziemlich exakt zwischen 2 Fahrstreifen über der Fahrbahnlinie, hat sie beide Fahrspuren im Blick. Ist sie mittig über einer Fahrspurt, hat sie genau diese im Blick. Eine LIDAR Einheit erfasst die Fahrzeuge (pro Einheit maximal 3 Fahrspuren). Die Lidareinheit ist äußerlich nicht von einer Fotoeinheit zu unterscheiden. Meinst ist sie etwas stärker geneigt als die Fotoeinheiten. Aus ihr wird nur LIDAR abgegeben, kein IR-Blitz, wie Aufnahmen von der Brücke aus des Kennzeichenscanners auf der A9 bei Röthenbach und des Scanners am Irschenberg zeigten. Im richtigen Abstand zur Aufnahmeeinheit wird ein unsichtbarer Infrarotblitz im Bereich von 900-950 nm ausgelöst und fotografiert das gesamte Fahrzeug mit Kennzeichen. Das Kennzeichen ist auch im IR-Bereich sehr reflektiv, wodurch es durch IR-Licht sehr gut aufgenommen werden kann. 
 
 Das aufgenommene Kennzeichenbild wird mittels OCR in Text umgewandelt. Laut offiziellen Angaben wird das so erfasste Kennzeichen mit einer Datenbank abgeglichen und bei keiner Übereinstimmung sofort angeblich wieder unwiederbringlich gelöscht. Quelle: https://www.stmi.bayern.de/med/pressemitteilungen/pressearchiv/2018/303b/index.php Kontrollieren kann das keiner. Es bedarf vermutlich nicht mehr als ein paar Mausklicks und schon werden alle vorbeifahrenden Kennzeichen gespeichert. Sofern die Bilder hierzu nicht gespeichert werden, gerät man als Unschuldiger besonders schnell ins Visier, da die korrekte Erkennungsrate sehr niedrig ist, siehe https://www.buzzfeed.com/de/marcusengert/kennzeichenerfassung-der-polizei-funktioniert-nicht
+
 Sehr wahrscheinlich werden die Kennzeichen immer mal wieder gespeichert, so ist es zumindest zwischen den Zeilen diesem Dokument http://www.daten-speicherung.de/data/Bf_Schriftsatz_Kfz-Massenscanning_By_2011-08-11_Anlage.pdf S.3  zu entnehmen. 
 >Zu Frage 3 der FDP-Fraktion: Bei negativem Abgleich würden die Daten unwiederbringlich gelöscht. Dementsprechend sei kein Bewegungsbild möglich. Anders sehe es in Fällen der polizeilichen Beobachtung aus. Hier würden Treffer zusammengeführt und an die ausschreibenden Stellen übermittelt. Rechtsgrundlage sei Art. 36 PAG.
 
 Staatliche Behörden legen Gesetze sehr kreativ aus. Vorstellbar ist: Man definiert einfach alle vorbeikommenden Personen / Fahrzeuge als zu beobachten und sieht sich im Recht alle vorbeikommenden Kennzeichen zu speichern.
 Daneben gibt es auch noch mobile Anlagen, die oftmals zusammen mit Blitzern aufgestellt werden, damit sie nicht wahrgenommen werden. Auch hier ist eine Enttarnung möglich, siehe https://github.com/Scan-Rec/Scan-Rec/wiki/Automatisierte-Erkennung
+
+Update: Wie zu vermuten war, wurden teilweiese sämtliche Kennzeichen inkl. des Fahrzeuges auf Vorrat gespeichert ohne gezielt nach einem bestimmten Kennzeichen gesucht zu haben, Quelle: https://www.heise.de/newsticker/meldung/Kfz-Kennzeichen-Scanning-Bayern-und-Brandenburg-speichern-Fahrer-auf-Vorrat-4420441.html
 
 Die offizielle Funktionsbeschreibung ist hier http://www.daten-speicherung.de/data/Gericht_Kfz-Massenscanning_By_2011-10-17.pdf ab Seite 2 nachzulesen.
 
@@ -34,7 +37,8 @@ Die offizielle Funktionsbeschreibung ist hier http://www.daten-speicherung.de/da
 >Auf weitere Nachfrage: "Bei Kennzeichenerfassungsanlagen an Autobahnen werden regelmäßig Kameras für jede einzelne Fahrspur installiert."
 
 >Die Beteiligten sind sich darüber einig, dass damit bis auf die oben protokollierten noch offenen Punkte Frage 1 abschließend beantwortet ist.
-## Funktionsweise der Enttarnungsanlage
+
+## Funktionsweise der AKE Enttarnungsanlage
 Digitalkameras reagieren sehr empfindlich auf Infrarot-Licht, daher haben gewöhnliche Kameras einen Sperrfilter für Infrarotlicht. Die Raspberry PI Camera V2 NOIR verzichtet auf den Sperrfilter. Dadurch eignet sie sich ideal zum Erkennen den IR-Blitz der Kennzeichenscanner. Wir richten die Kamera einfach nach hinten aus, nehmen das Video auf und schauen es zu Hause auf der Suche nach dem IR-Blitz an. Die Videos können in bis zu 4facher Geschwindigkeit (Rechnerabhängig ob es flüssig läuft) auf der Suche nach dem Infrarotblitz angesehen werden. Beispielvideo https://github.com/Scan-Rec/Scan-Rec/blob/master/Ressourcen/BlitzSerie/IR%20Blitz%20von%20hinten.mp4 
 
 Videos der PI Camera werden grundsätzlich im H264-Format aufgenommen. Dieses Format ist unpraktisch, da nicht festgelegt, wieviel Bilder pro Sekunde angezeigt werden sollen und man so im Player kaum vorwärts und rückwärts springen kann. Deswegen werden für bessere Handhabbarkeit die Videos nach der Aufnahme in MP4 umgewandelt.
