@@ -1,4 +1,4 @@
-# Tipps und Tricks
+# Tipps und Tricks zur Enttarnung von AKE Kennzeichenerfassungsanlagen
 Hier finden sich ein paar Tipps und Tricks, die es zu beachten gilt.
 ## Getönte Heckscheiben vermeiden
 Getönte Heckscheiben zeigten sich in unseren Tests nur wenig IR-Durchlässig. Wir haben keine Enttarnungsfahrt mit Filmen durch getönte Heckscheiben durchgeführt. Mit einer Raspberry-PI-NOIR Kamera könnte es klappen, bei den alternativen Enttarnungsmethoden, wie einer Handykamera, gehen wir davon aus, dass hier nichts sichtbar sein wird.
@@ -19,6 +19,8 @@ Durch den Rolling-Shutter-Effekt und der sehr kurzen Dauer es IR-Blitzes kann es
 Beispielbilder:
 ![](https://raw.githubusercontent.com/Scan-Rec/Scan-Rec/master/Ressourcen/Rolling-Shutter/Rollingshutter%20Verlust%20Original%20Videobild.jpg)
 Dieses Bild ist unbearbeitet. Je nach Blickwinkel ist hier kaum ein IR-Blitz zu erkennen.
+
+
 ![](https://raw.githubusercontent.com/Scan-Rec/Scan-Rec/master/Ressourcen/Rolling-Shutter/Rollingshutter%20Verlust%20durch%20Gammakorrektur%20besser%20sichtbar%20gemacht.jpg)
 Dreht man das Gamma hoch, sind die Reste des IR-Blitzes deutlich zu erkennen. Tipp: Im VLC die Hardwarebeschleunigung deaktivieren um dort die Gamma-Erhöhung direkt beim Videoabspielen zu nutzen. Anleitung https://forum.videolan.org/viewtopic.php?t=145008 Wichtig. VLC danach beenden und neustarten, dann klappt es mit dem Gamma.
 
