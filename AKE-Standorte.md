@@ -1,13 +1,14 @@
 # AKE Standorte
-## Karte
+## AKE Karte
 Eine aktuell gehaltene Karte mit den Kennzeichenscannern findet sich hier https://umap.openstreetmap.fr/en/map/ake-deutschland_234435
-## Allgemeines
+## Allgemeines zu den Standorten des Kennzeichen-Scannings
 Die nachfolgenden Beschreibungen beziehen sich auf die bayerischen Kennzeichenscanner, da Detailangaben für die brandenburgischen Scanner fehlen. 
 
-### Position 
-Die Kennzeichenscanner sind meist so angebracht, dass sie kurz nach der Landesgrenze (Ausland oder andere Bundesländer) in Richtung Landesinnere stehen. In Richtung Ausland stehen die Scanner ca. 50-150 km vor der Grenze. Dadurch bleibt genug Zeit im weiteren Streckenverlauf auf die Autobahn zu fahren und das Fahrzeug herauszuziehen oder um schnell abzufahren, sollte man ohne Umgehungsmaßnahmen durch einen Scanner gefahren :grin:
+### Position der Kennzeichenscanner AKE Anlagen
+Die Kennzeichenscanner sind meist so angebracht, dass sie kurz nach der Landesgrenze (Ausland oder andere Bundesländer) in Richtung Landesinnere stehen. In Richtung Ausland stehen die Scanner ca. 50-150 km vor der Grenze. Dadurch bleibt genug Zeit im weiteren Streckenverlauf auf die Autobahn zu fahren und das Fahrzeug herauszuziehen oder um schnell abzufahren, sollte man ohne Umgehungsmaßnahmen durch einen Scanner gefahren sein :grin:
 Vermutlich liefern die Anlagen auch die gefahrene Geschwindigkeit mit, sodass sich die erwartete Auffangposition besser abschätzen lässt. An der A8 sieht man des Öfteren in Richtung Österreich sogar „Abfangjäger“, die sich an zahlreichen (Behelfs-)Ausfahren positioniert haben. Die Kennzeichenscannerpositionen sind sehr strategisch gewählt. Eine weiträumige Versetzung ist daher unpraktikabel und in der näheren Umgebung sind sie schnell wiedergefunden.
-### Örtliche Lage
+
+### Örtliche Lage der AKE
 Die Scanner sind meist an Standorten angebracht, die hinter Lärmschutzwänden, Erdwällen oder natürlichem Sichtschutz liegen, sodass sie von Spaziergängern, Landwirten usw. nur selten zu Gesicht bekommen sind.
 
 Beispiel Kennzeichenscanner auf der A8 bei Aufham:
@@ -31,7 +32,7 @@ Es könnte sich jedoch auch um die E533 handeln, die von Österreich kommend üb
 In Bayern wird immer nur in eine Fahrtrichtung gescannt (bei den bisher gefundenen Scannern), während in Brandenburg an manchen Standorten Kennzeichen in beide Richtungen erfasst werden.
 
 
-### Bewusste Desinformation durch Behörden?
+### KFZ-Kennzeichen-Scanning: Bewusste Desinformation durch Behörden?
 Zu manchen Kennzeichenscannerpositionen sind verschiedene Angaben im Internet vorhanden. Es kommt der Verdacht auf, dass die Behörden gezielte Falschinformationen gestreut/veröffentlicht haben. Auf unsere Karte http://umap.openstreetmap.fr/en/map/ake-deutschland_234435 könnt ihr euch verlassen. Wenn dort an einem Standort nicht „Quelle“ steht, haben wir die exakte Position verifiziert.
 ### A12
 Beispielsweise der brandenburgische Scanner auf der A12 befindet sich laut http://www.martinarenner.de/uploads/media/1803288.pdf S. 2 zwischen Storkow und Fürstenwalde, während er laut Kommentaren bei netzpolitik.org https://netzpolitik.org/2013/automatische-kennzeichenfahndung-wir-veroffentlichen-die-standorte-der-kennzeichenscanner-in-brandenburg/ bei 52.31997,13.779427 sein soll. Dieser exakte Standort ist ebenfalls in unserer Karte verzeichnet.
@@ -39,6 +40,6 @@ Beispielsweise der brandenburgische Scanner auf der A12 befindet sich laut http:
 Auf der A15 bei Loebenhof befände sich laut http://www.martinarenner.de/uploads/media/1803288.pdf S. 2 zwischen der AS Groß Lübbenau und AS Vetschau. Laut Kommentaren bei netzpolitik.org https://netzpolitik.org/2013/automatische-kennzeichenfahndung-wir-veroffentlichen-die-standorte-der-kennzeichenscanner-in-brandenburg/ bei 51,774452° 14,086372° (so auch auf unserer Karte verzeichnet). Wir hoffen natürlich auf baldige exakte Verifizierung durch Bilder/Videos mit GPS Position.
 ### A8
 Laut Openstreetmaps befände sich einer auf der A8 am Irschenberg in Fahrtrichtung München https://www.openstreetmap.org/node/2540954475#map=16/47.8279/11.9158 auf 47.8278214, 11.9164860, die tatsächliche Position ist jedoch in Richtung Salzburg 47.851433 11.863635 Das sind 17 km Unterschied!
-### Zuverlässige Quellen
+### Zuverlässige Quellen zu AKE Standorten
 Sehr hilfreich hat sich diese Quelle http://www.verkehrsportal.de/board/index.php?showtopic=81839 erwiesen, alle dort beschriebenen Scanner konnten aufgefunden und exakt kartiert werden.
 
