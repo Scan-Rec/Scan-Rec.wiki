@@ -21,6 +21,8 @@ Beispielbilder:
 Dieses Bild ist unbearbeitet. Je nach Blickwinkel ist hier kaum ein IR-Blitz zu erkennen.
 
 
+
+
 ![](https://raw.githubusercontent.com/Scan-Rec/Scan-Rec/master/Ressourcen/Rolling-Shutter/Rollingshutter%20Verlust%20durch%20Gammakorrektur%20besser%20sichtbar%20gemacht.jpg)
 Dreht man das Gamma hoch, sind die Reste des IR-Blitzes deutlich zu erkennen. Tipp: Im VLC die Hardwarebeschleunigung deaktivieren um dort die Gamma-Erhöhung direkt beim Videoabspielen zu nutzen. Anleitung https://forum.videolan.org/viewtopic.php?t=145008 Wichtig. VLC danach beenden und neustarten, dann klappt es mit dem Gamma.
 
