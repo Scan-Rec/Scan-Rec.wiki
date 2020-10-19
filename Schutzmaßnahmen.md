@@ -68,7 +68,7 @@ Mit Blitz seitlich:
 Um das Vorhandensein der Folie deutlich erkennbar zu machen wurde Diagonal ein Streifen kennzeichenseitig angebracht.
 
 Wenn das Kennzeichen komplett mit der Folie bespannt ist, fällt sie kaum auf.
-### Die Folie 
+### Die Sonnenschutzfolie gegen automatisierte Kennzeichenerfassung
 Die Folie ist eigentlich fürs Fenster zum Sonnenschutz gedacht und hervorragend für Datenschutzzwecke geeignet. Die IR-Rückweisung beträgt 97 %, sichtbares Licht wird dabei nur wenig blockiert, sodass die Folie bei Tag kaum auffällt Datenblatt: https://multimedia.3m.com/mws/media/1435984O/produktinformation-3m-prestige-70-ext-window-film.pdf
 
 Die Folie ist sehr günstig, 40x40 cm kosten aktuell 9,90 € und reicht für 2 Kennzeichen http://dasfolienkartell.de/Gebaeudefolien/Sonnenschutzfolien/3M-Prestige-70-Exterior.html Woanders eventuell sogar noch günstiger erhältlich. Es gibt eine Exterior und eine Interior Variante. Exterior ist für den Außeneinsatz. Die Bilder entstanden mit der Exterior Variante. 
